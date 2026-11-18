@@ -3,7 +3,7 @@ name: Cloudflare R2 Daily workflow - All Categories
 on:
   schedule:
     # Run every 2 days at 12:00 AM UTC
-    - cron: '0 0 */2 * *'
+    - cron: '39 0 */2 * *'
   
   workflow_dispatch:  # Allow manual trigger with category selection
     inputs:
